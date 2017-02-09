@@ -7,7 +7,7 @@ Don't use ALL the commands without know what each one does.
 
 OR
 
-(NOT RECOMMENDED AT ALL)
+**(NOT RECOMMENDED AT ALL)**
 
 ```
 wget https://raw.githubusercontent.com/djprmf/cPanel-Disk-Cleaner/master/cpanel-disk-cleaner
